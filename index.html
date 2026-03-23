@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Estilos customizados -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- Tailwind CSS via CDN (modo browser) -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Museu Nacional</title>
+  </head>
+
+  <!-- Layout em grid de 3 colunas com imagem de fundo repetida horizontalmente -->
+  <body
+    class="grid grid-cols-3 bg-[url(./img/fundo.png)] bg-[#f4f2ee] bg-repeat-x justify-items-center"
+  >
+
+    <!-- ===================== HEADER ===================== -->
+    <!-- Ocupa as 3 colunas; em telas grandes vira linha horizontal -->
+    <header
+      class="w-full h-30  col-span-3 flex flex-col justify-between items-center lg:flex-row lg:items-start lg:w-4/5"
+    >
+      <!-- Logo / Título do site -->
+      <div class="pt-6 flex items-center justify-center">
+        <h1 class="text-white pr-2 text-3xl">
+          Museu
+          <h1 class="text-[#9b671a] text-3xl">Nacional</h1>
+        </h1>
+      </div>
+
+      <!-- Menu de navegação principal -->
+      <nav class="lg:pt-9 lg:pr-4">
+        <ul class="flex gap-2 text-sm items-center justify-center ">
+          <li><a class="text-[#9b671a]" href="">Home</a></li>
+          <li><a class="text-[#9b671a]" href="">Exposições</a></li>
+          <li><a class="text-[#9b671a]" href="">Acervo</a></li>
+          <li><a class="text-[#9b671a]" href="">Videos</a></li>
+          <li><a class="text-[#9b671a]" href="">Fotos</a></li>
+          <li><a class="text-[#9b671a]" href="">Contato</a></li>
+        </ul>
+      </nav>
+    </header>
+    <!-- =================== FIM HEADER =================== -->
+
+    <!-- ===================== MAIN ===================== -->
+    <!-- Conteúdo principal em grid de 4 colunas, centralizado em telas grandes -->
+    <main class=" grid grid-cols-3 col-span-3 w-full lg:w-4/5 lg:gap-4  ">
+
+      <!-- Imagem de destaque do museu (banner) -->
+       <div class="col-span-3 lg:col-span-2 ">
+         <img src="./img/museu.png" class=" w-full " alt="" />
+
+       </div>
+
+     
+      <!-- Bloco de vídeo do YouTube (ocupa 2 colunas) -->
+      <div class="w-full h-full col-span-2 overflow-hidden lg:col-start-1 lg:col-span-1" id="video">
+        <h3 class="text-xs bg-[#252217] text-[#9b671a]">
+          Vídeo: CONHEÇA O MUSEU NACIONAL
+        </h3>
+        <div class="h-full overflow-hidden">
+          <iframe
+            class="w-full h-full"
+            src="https://www.youtube.com/embed/IkHA0Ih6N_k?si=lvlrh5pXTARyOvBy"
+            title="YouTube video player"
+            frameborder="0"
+            allow="
+              accelerometer;
+              autoplay;
+              clipboard-write;
+              encrypted-media;
+              gyroscope;
+              picture-in-picture;
+              web-share;
+            "
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+       <!-- Imagem de depoimento (ocupa 1 coluna) -->
+      <div class="border-5 col-span-1 overflow-hidden lg:col-start-3 lg:row-start-1 lg:col-span-1 " id="img-depoimento">
+        <img
+          src="./img/depoimento.png"
+          class="w-full h-full object-cover lg:object-cover"
+          alt="Depoimento"
+        />
+      </div>
+      
+
+      <!-- Seção: Mapa de localização do museu -->
+      <div id="encontreMuseu" class="w-full h-full col-span-full overflow-hidden lg:col-start-2 lg:row-start-2 lg:col-span-1">
+        <h1 class="flex justify-center text-base bg-[#252217] text-[#9b671a]">Encontre o Museu</h1>
+        <iframe class="w-full h-full" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3675.206445749915!2d-43.22910382227789!3d-22.90575503783889!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x997e58a085b7af%3A0x4d11e9a933d38ce3!2sMuseu%20Nacional%20-%20UFRJ!5e0!3m2!1spt-BR!2sbr!4v1774240716320!5m2!1spt-BR!2sbr"  style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+
+      <!-- Seção: Lista de exposições em cartaz -->
+      <div id="exposicoes" class=" col-span-full  lg:col-span-1 lg:row-span-2 lg:overflow-scroll lg:overflow-x-hidden">
+        <h1 class="flex justify-center text-base bg-[#252217] text-[#9b671a] ">Exposições</h1>
+        <div class=" ">
+
+          <ul class="">
+              <li class="bg-[#ccc7b5] lg:bg-transparent p-4  ">
+                  Exposição 1: "A História do Brasil"
+              </li>
+              <li class="bg-[#ccc7b5] lg:bg-transparent p-4  ">
+                  Exposição 2: "Civilizações Antigas"
+              </li>
+              <li class="bg-[#ccc7b5] lg:bg-transparent p-4  ">
+                  Exposição 3: "Arte e Cultura"
+              </li>
+              <li class="bg-[#ccc7b5] lg:bg-transparent p-4  ">
+                  Exposição 4: "Guerras e Conflitos"
+              </li>
+              <li class="bg-[#ccc7b5] lg:bg-transparent p-4  ">
+                  Exposição 5: "Ciência e Tecnologia"
+              </li>
+              <li class="bg-[#ccc7b5] lg:bg-transparent p-4  ">
+                  Exposição 6: "Animais prehistóricos"
+              </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Seção: Texto sobre a história do museu -->
+      <div id="historia" class=" col-span-full lg:col-span-1 lg:row-span-2 lg:overflow-scroll lg:overflow-x-hidden">
+        <h1 class="flex justify-center text-base bg-[#252217] text-[#9b671a] ">História</h1>
+        <p class="bg-[#ccc7b5] p-4 lg:bg-transparent"> ">
+          O Museu Nacional do Rio de Janeiro, fundado em 1818, é um dos mais
+          importantes museus de história natural e antropologia do Brasil. Localizado
+          no Palácio de São Cristóvão, o museu abriga uma vasta coleção de artefatos
+          históricos, científicos e culturais, incluindo fósseis, artefatos indígenas,
+          obras de arte e documentos históricos. O museu é um centro de pesquisa e
+          educação, atraindo visitantes de todo o mundo para explorar a rica história
+          e diversidade cultural do Brasil.
+      </div>
+
+      <!-- Seção: Galeria de fotos com imagens do museu -->
+      <div id="galeriaFotos" class="col-span-full lg:col-span-1 lg:col-start-3">
+        <h1 class="flex justify-center text-base bg-[#252217] text-[#9b671a] ">Galeria de Fotos</h1>
+        <div class="grid grid-cols-2">
+
+            <!-- Foto 1 -->
+            <div class="py-10 flex justify-center w-full bg-[url(./img/fundo-foto.png)] bg-no-repeat bg-center col-span-full lg:col-span-1">
+                <img class="" src="./img/imagem1.jpg" alt="">
+            </div>
+
+            <!-- Foto 2 -->
+            <div class="py-10 flex justify-center w-full bg-[url(./img/fundo-foto.png)] bg-no-repeat bg-center col-span-full lg:col-span-1">
+                <img class="" src="./img/imagem2.jpg" alt="">
+            </div>
+
+            <!-- Foto 3 -->
+            <div class="py-10 flex justify-center w-full bg-[url(./img/fundo-foto.png)] bg-no-repeat bg-center col-span-full lg:col-span-1">
+                <img class="" src="./img/imagem3.jpg" alt="">
+            </div>
+
+            <!-- Foto 4 -->
+            <div class="py-10 flex justify-center w-full bg-[url(./img/fundo-foto.png)] bg-no-repeat bg-center col-span-full lg:col-span-1">
+                <img class="" src="./img/imagem4.jpg" alt="">
+            </div>
+
+            <!-- Foto 5 -->
+            <div class="py-10 flex justify-center w-full bg-[url(./img/fundo-foto.png)] bg-no-repeat bg-center col-span-full lg:col-span-1">
+                <img class="" src="./img/imagem5.jpg" alt="">
+            </div>
+
+            <!-- Foto 6 -->
+            <div class="py-10 flex justify-center w-full bg-[url(./img/fundo-foto.png)] bg-no-repeat bg-center col-span-full lg:col-span-1">
+                <img class="" src="./img/imagem6.jpg" alt="">
+            </div>
+
+        </div>
+      </div>
+
+      <!-- Seção: Formulário para agendamento de visita -->
+      <div id="faca-visita" class=" bg-[#ccc7b5] col-span-3 lg:col-start-3 lg:row-start-2 lg:col-span-1">
+        <h1 class="text-xl flex justify-center bg-[#252217] text-[#9b671a]">Faça uma visita</h1>
+
+        <form action="" class="grid grid-cols-2 p-8">
+
+          <!-- Campo: Data da visita -->
+          <label for="Data">Data:</label>
+          <input
+            class="bg-white border-1 w-25 h-7 mx-5"
+            type="text"
+            name="Data"
+            id="Data"
+            placeholder="dd/mm/yyyy"
+          />
+
+          <!-- Campo: Quantidade de pessoas -->
+          <label for="qtdPessoas" class="">Qtd de Pessoas:</label>
+          <input
+            class="bg-white border-1 w-25 h-7 mx-5 block"
+            type="number"
+            value="1"
+            name="qtdPessoas"
+            id="qtdPessoas"
+            placeholder="Número de pessoas"
+          />
+
+          <!-- Botão de envio do formulário -->
+          <button
+            class="bg-[#9b671a] text-white px-4 py-1 col-span-2 mt-4"
+            type="submit"
+          >
+            Agendar
+          </button>
+        </form>
+      </div>
+
+    </main>
+    <!-- ==================== FIM MAIN ==================== -->
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="w-full lg:w-4/5  col-span-3">
+      <div class="flex justify-center pt-4">
+        
+        <img class="object-cover" src="./img/fundo-rodape.png " alt="fundo rodape">
+      </div>
+
+      <nav>
+        <ul class=" p-5 flex justify-center items-center">
+          <li><a class="px-1 text-[#9b671a]" href="">Home</a></li>
+          <li><a class="px-1 text-[#9b671a]" href="">Exposições</a></li>
+          <li><a class="px-1 text-[#9b671a]" href="">Acervo</a></li>
+          <li><a class="px-1 text-[#9b671a]" href="">Videos</a></li>
+          <li><a class="px-1 text-[#9b671a]" href="">Fotos</a></li>
+          <li><a class="px-1 text-[#9b671a]" href="">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="flex justify-center">
+        <p class="text-xs">2019 - <span class="text-[#9b671a]">Museu Nacionnal</span> - Todos os direitos reservados</p>
+      </div>
+      
+    </footer>
+    <!-- ==================== FIM FOOTER =================== -->
+
+  </body>
+</html>
